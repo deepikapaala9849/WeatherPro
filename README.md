@@ -38,3 +38,5 @@ A full-stack weather forecasting web application that provides real-time weather
 
 ## Author
 Deepika Paala
+## Demo Video
+[Watch Project Demo](https://drive.google.com/file/d/1QoHv1W1gBqgbwNMXL5SlON-fWNZoAKMZ/view?usp=drive_link)
